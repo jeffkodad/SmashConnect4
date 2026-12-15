@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fighter Select</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="panel">
+    <form id="add-player" class="add-player" autocomplete="off">
+      <input id="player-name" type="text" placeholder="Add player" maxlength="24" required>
+      <input id="player-color" type="color" title="Player color">
+      <button type="submit">Add</button>
+    </form>
+
+    <ul id="players" class="players"></ul>
+
+    <div class="controls">
+      <label class="check"><input id="grayscale" type="checkbox"> Black &amp; white</label>
+      <label class="check"><input id="show-names" type="checkbox"> Names</label>
+      <button id="undo" type="button" title="Undo (Cmd+Z)">Undo</button>
+      <button id="reset" type="button" class="danger">Clear board</button>
+      <span class="help" title="Pick a player, then click fighters to claim them. Click your own fighter again to release it. Right-click any fighter to clear it. Keys 1–9 switch players.">?</span>
+    </div>
+  </header>
+
+  <main>
+    <div id="grid" class="grid"></div>
+  </main>
+
+  <script src="roster.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
